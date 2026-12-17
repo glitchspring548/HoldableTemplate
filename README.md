@@ -33,3 +33,5 @@ The repository's current source contains attribution references to the following
 
 # Please give credits
 When I ([@glitchspring548](https://www.github.com/glitchspring548)) (@glitchspring on discord) originaly created this template people immediately started to clam that it was not mine and instead was theirs.
+
+Glitch
