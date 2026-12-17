@@ -32,4 +32,4 @@ The repository's current source contains attribution references to the following
 - **BNM-Android**, **Dobby**, and **OpenSSL** — native dependencies CMake build.
 
 # Please give credits
-When I ([@glitchspring548](https://www.github.com/glitchspring548)) originaly created this template people immediately started to clam that it was not mine and instead was theirs.
+When I ([@glitchspring548](https://www.github.com/glitchspring548)) (@glitchspring on discord) originaly created this template people immediately started to clam that it was not mine and instead was theirs.
